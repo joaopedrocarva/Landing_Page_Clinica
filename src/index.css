@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 357 100% 21%;
+    --foreground: 0 100% 96%;
+
+    --card: 357 100% 16%;
+    --card-foreground: 0 100% 96%;
+
+    --popover: 357 100% 14%;
+    --popover-foreground: 0 100% 96%;
+
+    --primary: 31 91% 66%;
+    --primary-foreground: 357 100% 12%;
+
+    --secondary: 357 100% 16%;
+    --secondary-foreground: 0 100% 96%;
+
+    --muted: 357 80% 26%;
+    --muted-foreground: 31 60% 70%;
+
+    --accent: 28 80% 45%;
+    --accent-foreground: 0 100% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 31 91% 66% / 0.2;
+    --input: 31 91% 66% / 0.15;
+    --ring: 31 91% 66%;
+
+    --radius: 0.25rem;
+
+    --gold: 31 91% 66%;
+    --gold-light: 31 91% 76%;
+    --ocre: 28 80% 45%;
+    --salmon: 358 57% 42%;
+    --wine: 357 100% 21%;
+    --wine-dark: 357 100% 14%;
+    --cream: 0 100% 96%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+
+    --shadow-gold: 0 0 30px hsl(31 91% 66% / 0.15);
+    --gradient-gold: linear-gradient(135deg, hsl(28 80% 45%), hsl(31 91% 66%));
+    --gradient-wine: linear-gradient(135deg, hsl(357 100% 14%), hsl(357 100% 21%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .border-gold {
+    border-color: hsl(var(--gold) / 0.3);
+  }
+
+  .bg-wine-dark {
+    background-color: hsl(var(--wine-dark));
+  }
+}
